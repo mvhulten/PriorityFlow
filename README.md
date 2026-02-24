@@ -13,10 +13,10 @@ For more details on the model and if you use PriorityFlow in published work plea
 Installing the R-package
 --------------------
 The priority flow functions are provided as an R package. To install it you will need to do the following:
-1. To use R packages from GitHub you need to have the devtools package installed:
+1. To use R packages from GitHub you need to have the remotes package installed:
 ```R
-install.packages('devtools')
-library(devtools)
+install.packages('remotes')
+library(remotes)
 ```
 
 2. Next you can install the PriorityFlow package:
