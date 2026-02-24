@@ -14,25 +14,26 @@ Installing the R-package
 --------------------
 The priority flow functions are provided as an R package. To install it you will need to do the following:
 1. To use R packages from GitHub you need to have the devtools package installed:
-```
-install.packages('devtools’)
+```R
+install.packages('devtools')
 library(devtools)
 ```
 
 2. Next you can install the PriorityFlow package:
-```
-install_github("lecondon/PriorityFlow", subdir="Rpkg”)
-library('PriorityFlow’)
+```R
+install_github("lecondon/PriorityFlow", subdir="Rpkg")
+library('PriorityFlow')
 ```
 3. If its installed correctly you should be able to run help and get information. Clicking on the index from here will give you a list of all of the available functions.
+```R
+help('PriorityFlow')
 ```
-help('PriorityFlow’)
-```
-*Note: If you are using the R-package then you can get rid of the 'source' calls at the top of the example workflows because the functions will already be loaded with the library.
+If you are using the R-package then you can get rid of the `source` calls at the top of the example workflows because the functions will already be loaded with the library.
 
 Getting  started
 --------------------
-The best way to get started with this toolset would be to walk through the 'Workflow_Example' R notebook or html file in this directory. Additionally, you can refer to the help files for all of the functions individually in index when if you run 'help('PriorityFlow')'
+The best way to get started with this toolset would be to walk through the 'Workflow_Example' R notebook or html file in this directory.
+Additionally, you can refer to the help files for all of the functions individually in index when if you run `help('PriorityFlow')`.
 
 DEM Processing
 --------------------
